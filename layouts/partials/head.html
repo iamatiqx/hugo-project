@@ -1,0 +1,13 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="{{ site.Params.description }}">
+<meta name="author" content="{{ site.Params.author }}">
+
+<title>{{ site.Params.author }} | {{ site.Params.role }}</title>
+
+<link rel="icon" type="image/png" href="/images/favicon.png">
+
+{{ with resources.Get "css/style.css" }}
+  {{ $styles := . | minify }}
+  <link rel="stylesheet" href="{{ $styles.RelPermalink }}">
+{{ end }}

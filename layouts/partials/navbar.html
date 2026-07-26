@@ -1,0 +1,28 @@
+<header class="site-header">
+  <nav class="navbar" aria-label="Main navigation">
+    <a class="navbar__logo" href="#hero" aria-label="{{ site.Title }} home">
+      {{ site.Params.author | default site.Title }}
+    </a>
+
+    <button
+      class="navbar__toggle"
+      type="button"
+      aria-expanded="false"
+      aria-controls="navbar-menu"
+      aria-label="Open navigation menu"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <ul class="navbar__menu" id="navbar-menu">
+      <li><a class="navbar__link" href="#about">About</a></li>
+      <li><a class="navbar__link" href="#skills">Skills</a></li>
+      <li><a class="navbar__link" href="#experience">Experience</a></li>
+      <li><a class="navbar__link" href="#projects">Projects</a></li>
+      <li><a class="navbar__link" href="#education">Education</a></li>
+      <li><a class="navbar__link" href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>

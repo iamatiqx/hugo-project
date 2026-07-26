@@ -1,0 +1,51 @@
+<section id="contact" class="section contact">
+  <div class="section__container">
+    <header class="section__header">
+      <p class="section__eyebrow">Let's connect</p>
+      <h2 class="section__title">Contact</h2>
+      <p class="section__lead">
+        Feel free to reach out via email or connect with me on social media. I look forward to hearing from you!
+      </p>
+    </header>
+
+    <div class="contact__grid">
+      <div class="contact__info">
+        <p>Let's start a conversation. I'm open to collaborations, freelance work, and data/AI projects.</p>
+
+        <ul class="contact__details">
+          <li>
+            <strong>Email</strong>
+            <a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a>
+          </li>
+          <li>
+            <strong>Location</strong>
+            <span>{{ site.Params.location }}</span>
+          </li>
+          <li>
+            <strong>Availability</strong>
+            <span>{{ site.Params.availability }}</span>
+          </li>
+        </ul>
+      </div>
+
+      <form class="contact__form" action="mailto:{{ site.Params.email }}" method="post" enctype="text/plain">
+        <div class="contact__field">
+          <label for="contact-name">Your Name</label>
+          <input id="contact-name" name="name" type="text" autocomplete="name" placeholder="John Doe" required>
+        </div>
+
+        <div class="contact__field">
+          <label for="contact-email">Your Email</label>
+          <input id="contact-email" name="email" type="email" autocomplete="email" placeholder="john@example.com" required>
+        </div>
+
+        <div class="contact__field">
+          <label for="contact-message">Your message</label>
+          <textarea id="contact-message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+        </div>
+
+        <button class="contact__submit" type="submit">Send Message</button>
+      </form>
+    </div>
+  </div>
+</section>

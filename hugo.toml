@@ -1,0 +1,17 @@
+baseURL = "https://example.org/"
+locale = "en-us"
+title = "Atique Shahriar"
+disableKinds = ["taxonomy", "term"]
+
+[params]
+  author = "Atique Shahriar"
+  role = "Data Analyst & AI/ML Enthusiast"
+  subtitle = "With a strong software development foundation"
+  intro = "Exploring data, analytics, and AI to uncover meaningful patterns and intelligent insights. Guided by an engineering mindset shaped through hands-on software development experience."
+  description = "Portfolio of Atique Shahriar - Data Analyst and AI/ML Enthusiast."
+  email = "satique06@gmail.com"
+  location = "Mirpur-1, Dhaka, Bangladesh"
+  availability = "Open for freelance projects"
+  resume = "/resume.pdf"
+  github = "https://github.com"
+  linkedin = "https://linkedin.com"
